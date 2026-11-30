@@ -22,5 +22,16 @@
         ]
       }
     ]
+  },
+  "extraKnownMarketplaces": {
+    "minoffia": {
+      "source": {
+        "source": "github",
+        "repo": "minho-nim/minoffia-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "minoffia-core@minoffia": true
   }
 }
